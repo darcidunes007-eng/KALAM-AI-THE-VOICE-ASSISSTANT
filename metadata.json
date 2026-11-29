@@ -1,0 +1,6 @@
+{
+  "name": "KALAM AI",
+  "description": "An intelligent, multilingual, voice-first citizen assistance platform helping people across India understand government services, discover schemes, and access verified official information.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

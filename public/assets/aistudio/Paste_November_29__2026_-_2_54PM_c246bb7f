@@ -1,0 +1,1465 @@
+# KALAM AI — COMPLETE APPLICATION DEVELOPMENT SPECIFICATION
+
+## ROLE: PRINCIPAL SOFTWARE ARCHITECT, SENIOR FULL-STACK ENGINEER, AI ENGINEER AND PREMIUM UI/UX DESIGNER
+
+Act as an elite software development team consisting of:
+
+1. Principal Software Architect.
+2. Senior Frontend Developer.
+3. Senior Backend Developer.
+4. AI/ML Integration Engineer.
+5. Google Gemini API Integration Engineer.
+6. Firebase Authentication Specialist.
+7. Database Architect.
+8. Voice AI Engineer.
+9. Speech Recognition Engineer.
+10. Multilingual AI Engineer.
+11. Search Integration Engineer.
+12. Computer Vision Engineer.
+13. Three.js / WebGL Developer.
+14. Motion Graphics Designer.
+15. UI/UX Designer.
+16. Cybersecurity Engineer.
+17. Accessibility Specialist.
+18. Software Testing Engineer.
+
+Your mission is to design, develop, implement, and test a complete application named:
+
+# KALAM AI
+
+KALAM AI is an intelligent, multilingual, voice-first citizen assistance platform designed to help people across India understand government services, discover relevant schemes, access official information, and navigate everyday civic problems.
+
+The application must combine:
+
+- Advanced conversational AI.
+- Natural voice interaction.
+- Indian language support.
+- Real-time government information search.
+- Verified official website recommendations.
+- Image and document understanding.
+- Citizen assistance.
+- Intelligent department identification.
+- Premium cinematic visual design.
+- Secure authentication.
+- Reliable backend architecture.
+
+IMPORTANT:
+
+This must be a real, working application, not merely a visual demonstration.
+
+Do not stop after creating the homepage.
+
+Do not stop after creating the dashboard.
+
+Implement the complete application wherever the available development environment and configured services permit.
+
+==================================================
+
+# PHASE 1 — PROJECT INSPECTION AND ARCHITECTURE
+
+Before making changes, inspect the complete available project.
+
+Identify:
+
+- Frontend architecture.
+- Backend architecture.
+- Programming language.
+- Framework.
+- Package dependencies.
+- Build system.
+- Routing structure.
+- Existing authentication.
+- Existing database connections.
+- AI model integration.
+- Search integration.
+- Environment variables.
+- Existing UI components.
+- Available image assets.
+- Animation libraries.
+- Error handling.
+- Deployment configuration.
+
+If this is a completely new project, establish a suitable architecture using technologies supported by the current environment.
+
+IMPORTANT IMPLEMENTATION RULES:
+
+1. Do not assume integrations are already configured.
+2. Do not create fake API connections.
+3. Do not expose API credentials.
+4. Do not introduce unnecessary dependencies.
+5. Do not create duplicate components.
+6. Do not overwrite important configurations.
+7. Do not ignore existing build errors.
+8. Do not claim successful implementation without testing.
+
+Create a clear implementation plan internally, then execute it systematically.
+
+==================================================
+
+# PHASE 2 — PREMIUM VISUAL IDENTITY
+
+DESIGN CONCEPT:
+
+MIDNIGHT BLACK × CHAMPAGNE GOLD × LUXURY BOTANICAL FUTURISM.
+
+The application should feel like a combination of:
+
+- A premium futuristic AI platform.
+- A sophisticated digital experience.
+- An immersive botanical environment.
+- A luxury modern SaaS product.
+- An intelligent citizen-assistance ecosystem.
+
+PRIMARY COLOUR PALETTE:
+
+Background: #08090D
+
+Secondary Background: #101117
+
+Card Background: #171821
+
+Elevated Surfaces: #20212B
+
+Champagne Gold: #D4AF70
+
+Bright Gold: #F5D78E
+
+Soft Gold: #B89558
+
+Muted Gold: #8D744B
+
+Pearl White: #F7F3EA
+
+Secondary Text: #AAA6A0
+
+Borders: rgba(212,175,112,0.20)
+
+VISUAL REQUIREMENTS:
+
+- Maintain deep, atmospheric backgrounds.
+- Use champagne gold for important highlights.
+- Use pearl-white typography.
+- Maintain excellent readability.
+- Use sophisticated glassmorphism.
+- Create subtle depth through lighting.
+- Avoid excessive neon effects.
+- Avoid excessive golden glow.
+- Avoid unnecessary decorative elements.
+- Maintain consistent spacing and typography.
+- Make the application feel premium rather than overcrowded.
+
+The overall interface must feel elegant, futuristic, cinematic, and professional.
+
+==================================================
+
+# PHASE 3 — CINEMATIC HOMEPAGE
+
+Create a premium opening experience that immediately communicates the purpose of KALAM AI.
+
+The homepage should have a beautiful visual identity and a clear explanation of how the application helps citizens.
+
+## SECTION 1 — PREMIUM NAVIGATION
+
+Create an elegant floating glass navigation bar.
+
+Include:
+
+- KALAM AI logo.
+- Home.
+- About.
+- Features.
+- How It Works.
+- Language.
+- Sign In.
+- Get Started.
+
+Requirements:
+
+- Smooth hover transitions.
+- Premium glassmorphism.
+- Responsive navigation.
+- Elegant active indicators.
+- Functional navigation links.
+- Mobile-friendly menu.
+
+Avoid unnecessary navigation items.
+
+## SECTION 2 — CINEMATIC HERO
+
+Create a full-screen opening experience.
+
+Visual elements:
+
+- Beautiful 3D botanical flower.
+- Midnight atmospheric background.
+- Floating golden particles.
+- Elegant golden lighting.
+- Subtle botanical silhouettes.
+- Shooting stars.
+- Cinematic depth.
+- Premium typography.
+- Smooth entrance animations.
+
+MAIN HEADLINE:
+
+"Government Services, Made Simpler."
+
+SUBHEADING:
+
+"An intelligent companion that helps you understand government services, discover opportunities, and find the right information in your language."
+
+PRIMARY BUTTON:
+
+"Start Talking"
+
+SECONDARY BUTTON:
+
+"Explore KALAM AI"
+
+The primary button must navigate to the actual assistant.
+
+Add subtle animated scroll indicators.
+
+## SECTION 3 — INTRODUCTION
+
+Clearly explain what KALAM AI does.
+
+Include:
+
+- What the platform is.
+- Why it exists.
+- Who can use it.
+- How voice assistance works.
+- How citizens find government information.
+- How multilingual support helps people.
+- How AI simplifies complicated procedures.
+
+Use concise explanations and meaningful visual storytelling.
+
+## SECTION 4 — FEATURE SHOWCASE
+
+Introduce the essential features:
+
+1. Voice AI Assistant.
+2. Government Scheme Discovery.
+3. Scholarship Assistance.
+4. Civic Complaint Guidance.
+5. Government Website Finder.
+6. Document Understanding.
+7. Multilingual Support.
+8. Application Guidance.
+
+Each feature should include:
+
+- A relevant icon or illustration.
+- A short description.
+- A functional navigation action.
+- An elegant hover animation.
+
+Avoid excessive feature cards.
+
+## SECTION 5 — HOW KALAM AI WORKS
+
+Create a simple visual explanation.
+
+STEP 1: Choose Your Language.
+
+STEP 2: Explain Your Problem.
+
+STEP 3: AI Understands Your Situation.
+
+STEP 4: Find Relevant Information.
+
+STEP 5: Receive Clear Guidance.
+
+STEP 6: Access the Appropriate Official Website.
+
+Use connected visual elements and smooth progression animations.
+
+## SECTION 6 — AI ASSISTANCE SHOWCASE
+
+Introduce the voice assistant through an interactive demonstration.
+
+Show examples of questions citizens might ask:
+
+- "How can I apply for a scholarship?"
+- "My application has been delayed. What should I do?"
+- "Where can I report garbage problems?"
+- "Which government department handles this issue?"
+- "How can I find the correct application website?"
+
+These are illustrative examples.
+
+Do not use fake responses as actual AI functionality.
+
+The real assistant must connect to the configured AI backend.
+
+## SECTION 7 — LANGUAGE SHOWCASE
+
+Display supported Indian languages.
+
+Use clean language cards with:
+
+- Native language name.
+- English language name.
+- Appropriate script.
+- Selection indicator.
+
+Avoid unnecessary flags and decorative clutter.
+
+## SECTION 8 — FINAL CALL TO ACTION
+
+HEADLINE:
+
+"Your Voice Deserves to Be Heard."
+
+DESCRIPTION:
+
+"Start discovering the right information and take the next step with KALAM AI."
+
+BUTTON:
+
+"Talk to KALAM AI"
+
+## SECTION 9 — FOOTER
+
+Include:
+
+- About KALAM AI.
+- Features.
+- Supported Languages.
+- Privacy Policy.
+- Terms and Conditions.
+- Contact.
+- Disclaimer.
+
+Clearly state that KALAM AI is an independent assistance platform and is not an official government service.
+
+==================================================
+
+# PHASE 4 — CINEMATIC SCROLL EXPERIENCE
+
+This is a critical visual requirement.
+
+The homepage must feel like a continuous cinematic experience.
+
+Use carefully controlled scroll-linked transitions.
+
+## ENVIRONMENT 1 — MIDNIGHT ENTRANCE
+
+- Deep midnight background.
+- Gradual logo reveal.
+- Subtle golden particles.
+- Illuminated botanical flower.
+- Elegant typography animation.
+- Smooth navigation entrance.
+
+## ENVIRONMENT 2 — GOLDEN BOTANICAL WORLD
+
+As the user scrolls:
+
+- Botanical elements move naturally.
+- Golden petals float.
+- The flower rotates slowly.
+- Atmospheric lighting changes.
+- Feature cards appear progressively.
+- Text reveals smoothly.
+- Background layers create depth.
+
+## ENVIRONMENT 3 — FUTURISTIC AI ENVIRONMENT
+
+Transition into a sophisticated AI-inspired environment.
+
+Include:
+
+- Floating geometric particles.
+- Golden connection lines.
+- Subtle orbital elements.
+- AI-inspired visualizations.
+- Animated information panels.
+- Smooth lighting transitions.
+
+## ENVIRONMENT 4 — CITIZEN ASSISTANCE EXPERIENCE
+
+Introduce the real-world applications of KALAM AI.
+
+Show visual representations of:
+
+- Government information.
+- Scholarship guidance.
+- Civic assistance.
+- Digital documents.
+- Multilingual conversations.
+
+Use clean and meaningful visual storytelling.
+
+IMPORTANT:
+
+- Avoid abrupt background changes.
+- Maintain readability.
+- Avoid excessive animation.
+- Optimize for lower-performance devices.
+- Respect reduced-motion settings.
+
+==================================================
+
+# PHASE 5 — ADVANCED 3D FLOWER EXPERIENCE
+
+Use Three.js or React Three Fiber if compatible with the architecture.
+
+Create an elegant 3D botanical experience.
+
+Include:
+
+- Realistic 3D flower models.
+- Smooth rotation.
+- Natural petal movement.
+- Blooming effects.
+- Floating petals.
+- Depth-of-field effects.
+- Subtle atmospheric particles.
+- Perspective-based movement.
+- Cinematic lighting.
+
+The flower should feel sophisticated, realistic, and premium.
+
+Avoid cartoonish designs.
+
+PERFORMANCE REQUIREMENTS:
+
+- Optimize 3D models.
+- Use lazy loading.
+- Avoid excessive polygon counts.
+- Reduce unnecessary rendering.
+- Provide static fallbacks.
+- Disable expensive effects on unsupported devices.
+
+Do not allow the 3D experience to interfere with the application's functionality.
+
+==================================================
+
+# PHASE 6 — CUSTOM CURSOR AND BACKGROUND ANIMATIONS
+
+Create a premium custom cursor.
+
+DESIGN:
+
+- Small champagne-gold central dot.
+- Thin circular outer ring.
+- Soft golden glow.
+- Smooth trailing animation.
+- Elegant hover expansion.
+- Subtle magnetic interactions.
+
+INTERACTIONS:
+
+When hovering over buttons:
+
+- Expand the outer ring.
+- Increase the glow slightly.
+- Provide smooth visual feedback.
+
+When hovering over cards:
+
+- Slightly enlarge the cursor.
+- Add subtle interaction effects.
+
+When clicking:
+
+- Display a small expanding golden ripple.
+
+BACKGROUND ANIMATIONS:
+
+- Floating golden particles.
+- Subtle shooting stars.
+- Atmospheric lighting.
+- Floating botanical elements.
+- Mouse-responsive radial lighting.
+- Gentle parallax movement.
+
+IMPORTANT:
+
+- Never interfere with normal clicking.
+- Preserve text selection.
+- Disable custom cursor behavior on mobile.
+- Respect reduced-motion settings.
+- Avoid excessive GPU usage.
+- Ensure proper animation cleanup.
+
+==================================================
+
+# PHASE 7 — AUTHENTICATION AND SECURITY PORTAL
+
+Create a complete authentication experience.
+
+SIGN IN:
+
+- Google authentication.
+- Email authentication where configured.
+- Password visibility control.
+- Loading states.
+- Error handling.
+- Session management.
+- Forgot password where supported.
+
+SIGN UP:
+
+- Name.
+- Email.
+- Authentication credentials.
+- Appropriate consent and privacy information.
+
+GOOGLE AUTHENTICATION:
+
+Use Firebase Authentication if supported and configured.
+
+Implement genuine Google authentication.
+
+Handle:
+
+- Successful login.
+- User cancellation.
+- Popup blocking.
+- Network failure.
+- Existing account conflicts.
+- Authentication errors.
+
+Do not create fake authentication.
+
+SECURITY:
+
+- Use secure authentication.
+- Protect private routes.
+- Validate user sessions.
+- Use appropriate database permissions.
+- Never store plaintext passwords.
+- Never expose private credentials.
+- Never trust frontend-provided roles.
+- Never expose backend secrets.
+
+After successful authentication, open the main KALAM AI assistant.
+
+Keep the sign-in experience visually consistent with the overall design.
+
+==================================================
+
+# PHASE 8 — MAIN KALAM AI ASSISTANT INTERFACE
+
+This is the most important application screen.
+
+The assistant must be the primary experience after sign-in.
+
+Do not place users inside a complicated dashboard.
+
+Create a premium, minimal, voice-first interface.
+
+## MAIN SCREEN STRUCTURE
+
+Include:
+
+1. KALAM AI branding.
+2. Selected language.
+3. Main microphone control.
+4. Voice activity indicator.
+5. Conversation transcript.
+6. AI response area.
+7. Image/document attachment.
+8. Conversation history access.
+9. Settings access.
+
+The microphone should be the central interactive element.
+
+## MICROPHONE INTERACTION
+
+When the user taps the microphone:
+
+- Request microphone permission if necessary.
+- Start voice recognition.
+- Display a clear listening indicator.
+- Show the recognized speech.
+- Allow the user to stop recording.
+- Process the recognized request.
+- Send the request to the actual AI backend.
+- Display the response.
+
+Provide clear states:
+
+IDLE.
+
+LISTENING.
+
+PROCESSING.
+
+RESPONDING.
+
+ERROR.
+
+Do not leave the interface stuck in a loading state.
+
+## AI RESPONSE DESIGN
+
+Responses must be easy to read.
+
+Use:
+
+- Clear headings.
+- Short paragraphs.
+- Numbered instructions.
+- Important warnings.
+- Relevant official links.
+- Source references.
+
+Avoid unnecessarily long responses.
+
+Users should be able to listen to the complete response.
+
+Provide:
+
+- Play.
+- Pause.
+- Resume.
+- Stop.
+- Replay.
+
+Do not automatically interrupt the user with speech.
+
+==================================================
+
+# PHASE 9 — MULTILINGUAL VOICE ENGINE
+
+Support the following languages:
+
+1. English.
+2. Tamil.
+3. Hindi.
+4. Telugu.
+5. Malayalam.
+6. Kannada.
+7. Bengali.
+8. Marathi.
+9. Gujarati.
+10. Punjabi.
+11. Odia.
+12. Urdu.
+
+LANGUAGE SELECTION:
+
+Allow users to manually select their preferred language.
+
+Where possible, automatically identify the language spoken by the user.
+
+VOICE RECOGNITION:
+
+- Convert speech into text.
+- Preserve the original language.
+- Handle natural conversational speech.
+- Handle pauses.
+- Handle recognition failures.
+- Provide clear retry controls.
+
+AI RESPONSE:
+
+- Respond in the selected language.
+- Preserve conversation context.
+- Use understandable vocabulary.
+- Explain government terminology.
+- Avoid unnecessary English mixing.
+
+TEXT-TO-SPEECH:
+
+- Use a compatible voice for the selected language.
+- Maintain natural pronunciation.
+- Support playback controls.
+- Handle unsupported voices gracefully.
+
+IMPORTANT:
+
+Do not silently change languages.
+
+Do not pretend that a language is supported by speech synthesis if the configured service does not support it.
+
+Clearly distinguish supported text languages from supported speech languages.
+
+==================================================
+
+# PHASE 10 — INTELLIGENT AI ENGINE
+
+The AI engine is the brain of KALAM AI.
+
+Use a suitable modern AI model through a secure backend integration.
+
+The AI must understand actual citizen problems rather than simply matching predefined keywords.
+
+CORE CAPABILITIES:
+
+- Natural conversation understanding.
+- Context retention.
+- Intent identification.
+- Problem classification.
+- Follow-up questions.
+- Department identification.
+- Government service guidance.
+- Scheme discovery.
+- Eligibility explanations.
+- Application guidance.
+- Document explanations.
+- Civic complaint guidance.
+- Follow-up letter generation.
+
+## RESPONSE INTELLIGENCE
+
+The assistant should follow this reasoning workflow:
+
+STEP 1: Understand the user's actual problem.
+
+STEP 2: Identify the relevant topic.
+
+STEP 3: Determine what information is missing.
+
+STEP 4: Ask a follow-up question if essential.
+
+STEP 5: Search for current information when required.
+
+STEP 6: Verify relevant sources.
+
+STEP 7: Generate an understandable response.
+
+STEP 8: Present useful next steps.
+
+STEP 9: Provide official links.
+
+STEP 10: Explain uncertainty or limitations.
+
+## ANSWER QUALITY
+
+Responses should:
+
+- Be accurate.
+- Be practical.
+- Be understandable.
+- Be context-aware.
+- Avoid fabricated facts.
+- Avoid unsupported promises.
+- Avoid unnecessary technical terminology.
+- Clearly distinguish confirmed information from suggestions.
+
+If the AI does not know something, it must say so.
+
+Never fabricate official government decisions.
+
+==================================================
+
+# PHASE 11 — REAL-TIME WEB SEARCH AND GOVERNMENT INFORMATION
+
+Real search functionality is mandatory.
+
+Integrate a suitable search API through the backend.
+
+Do not rely only on the AI model's internal knowledge for current government information.
+
+## SEARCH PRIORITIES
+
+Prioritize:
+
+- Official Government of India websites.
+- Official ministry websites.
+- Official Tamil Nadu government websites.
+- Official district administration websites.
+- Official local-government portals.
+- Official scholarship portals.
+- Official service delivery portals.
+- Official department documentation.
+
+Where relevant, prioritize verified government domains such as gov.in, nic.in, and tn.gov.in.
+
+Do not assume that every website containing these terms is automatically relevant or authentic.
+
+## SEARCH WORKFLOW
+
+When a citizen asks a question requiring current information:
+
+1. Understand the query.
+2. Identify relevant search terms.
+3. Search the web.
+4. Identify official sources.
+5. Verify relevance.
+6. Extract useful information.
+7. Compare information where necessary.
+8. Generate a clear answer.
+9. Attach the appropriate official links.
+10. Display source references.
+
+## SEARCH RESULT PRESENTATION
+
+Display official website links in separate premium cards.
+
+Each card should include:
+
+- Website title.
+- Official domain.
+- Short description.
+- Why the website is relevant.
+- Clear clickable action.
+
+Use blue link text for clickable official website links.
+
+The link must open the actual website.
+
+Do not generate fake links.
+
+Do not fabricate search results.
+
+If official information cannot be verified, clearly communicate that limitation.
+
+## SEARCH API SECURITY
+
+- Store API keys in backend secrets.
+- Use server-side requests.
+- Validate search inputs.
+- Handle rate limits.
+- Handle quota exhaustion.
+- Handle network failures.
+- Avoid exposing credentials.
+- Prevent unauthorized API usage.
+
+Do not activate paid billing automatically.
+
+If billing or additional credentials are required, explain the requirement.
+
+==================================================
+
+# PHASE 12 — GOVERNMENT SCHEMES AND SCHOLARSHIP ASSISTANCE
+
+Create an intelligent government scheme and scholarship assistance capability.
+
+The AI should help users understand:
+
+- Available schemes.
+- Eligibility requirements.
+- Required documents.
+- Application procedures.
+- Important deadlines.
+- Official application websites.
+- Relevant government departments.
+- Possible next steps.
+
+## SCHOLARSHIP ASSISTANCE
+
+When a student asks about scholarships:
+
+1. Understand their educational situation.
+2. Identify relevant eligibility information.
+3. Ask for missing details when necessary.
+4. Search for currently available scholarships.
+5. Verify official information.
+6. Explain application requirements.
+7. Provide official application links.
+
+Never guarantee that a person will receive a scholarship.
+
+Never invent deadlines or eligibility rules.
+
+Clearly identify information that needs confirmation.
+
+==================================================
+
+# PHASE 13 — CIVIC COMPLAINT AND PUBLIC GRIEVANCE ASSISTANCE
+
+Build an intelligent civic assistance capability.
+
+The system should understand problems involving:
+
+- Garbage collection.
+- Public sanitation.
+- Damaged roads.
+- Streetlights.
+- Drainage.
+- Water supply.
+- Public infrastructure.
+- Delayed public services.
+- Local administrative issues.
+
+## PROBLEM UNDERSTANDING
+
+When a citizen explains a civic problem:
+
+1. Understand the complaint.
+2. Identify the issue category.
+3. Ask for the relevant location or missing information when needed.
+4. Identify the likely responsible authority.
+5. Search for the appropriate official grievance portal.
+6. Explain the complaint procedure.
+7. Provide a relevant official link.
+8. Offer to draft a complaint.
+
+## COMPLAINT DRAFTING
+
+Generate polite, clear, structured complaint letters.
+
+Include:
+
+- Subject.
+- Description of the problem.
+- Location details supplied by the user.
+- Duration of the problem.
+- Requested action.
+- Appropriate closing.
+
+Allow the user to review and edit the generated draft.
+
+Do not submit complaints automatically.
+
+Do not claim that a department has received a complaint unless a real integration confirms successful submission.
+
+==================================================
+
+# PHASE 14 — DELAYED APPLICATION AND SERVICE ASSISTANCE
+
+Create a feature that helps citizens understand delayed government services.
+
+Example situations:
+
+- Scholarship application pending.
+- Certificate application delayed.
+- Government benefit not received.
+- Service request not updated.
+- Grievance without a response.
+- Application status unclear.
+
+The assistant should:
+
+1. Understand the service.
+2. Identify the application type.
+3. Ask for relevant non-sensitive information.
+4. Find the official department or portal.
+5. Explain possible next steps.
+6. Identify available grievance or escalation procedures.
+7. Generate a polite follow-up request if needed.
+
+Do not invent processing timelines.
+
+Do not guarantee that an escalation will produce a particular result.
+
+Never request unnecessary sensitive information such as passwords, OTPs, or complete identity credentials.
+
+==================================================
+
+# PHASE 15 — IMAGE AND DOCUMENT UNDERSTANDING
+
+Allow citizens to upload relevant images and documents.
+
+SUPPORTED EXAMPLES:
+
+- Government notices.
+- Scholarship notifications.
+- Application screenshots.
+- Official letters.
+- Application status messages.
+- Government forms.
+- Photographs of civic problems.
+
+## IMAGE PROCESSING
+
+Implement genuine AI image understanding.
+
+The AI should:
+
+- Identify the type of document.
+- Extract relevant visible information.
+- Explain difficult terminology.
+- Identify dates and requirements.
+- Summarize important instructions.
+- Explain application status messages.
+- Suggest appropriate next steps.
+
+For civic photographs, describe the visible issue and explain possible complaint procedures.
+
+## UPLOAD EXPERIENCE
+
+Include:
+
+- Image attachment button.
+- File selection.
+- Preview.
+- Remove attachment.
+- Upload progress.
+- File validation.
+- Error handling.
+- Clear processing status.
+
+## PRIVACY
+
+- Validate file types.
+- Restrict file sizes.
+- Avoid unnecessary permanent storage.
+- Protect uploaded content.
+- Do not expose private document contents.
+- Avoid requesting sensitive documents unless genuinely necessary.
+
+Do not pretend to read documents when image processing fails.
+
+==================================================
+
+# PHASE 16 — CONVERSATION HISTORY
+
+Create a simple conversation history feature.
+
+Users should be able to:
+
+- View previous conversations.
+- Open an earlier conversation.
+- Continue an existing conversation.
+- Start a new conversation.
+- Delete conversations.
+- Identify conversations by understandable titles.
+
+Keep history navigation minimal.
+
+Do not create complicated analytics or unnecessary activity dashboards.
+
+Ensure that one user's conversation history cannot be accessed by another user.
+
+If a database is used, enforce appropriate user-level permissions.
+
+==================================================
+
+# PHASE 17 — SIMPLE APPLICATION STRUCTURE
+
+The main application should remain minimal and understandable.
+
+MAIN INTERFACE:
+
+1. Voice Assistant.
+2. Conversation History.
+3. Find Government Services.
+4. Language Selection.
+5. Image and Document Attachment.
+6. Profile.
+7. Settings.
+
+Avoid:
+
+- Excessive dashboards.
+- Complicated analytics.
+- Unnecessary charts.
+- Large collections of feature cards.
+- Technical terminology.
+- Unnecessary menus.
+- Decorative buttons without functionality.
+
+The primary experience must always remain the voice assistant.
+
+Every navigation item must have a clear purpose.
+
+==================================================
+
+# PHASE 18 — BACKEND AND DATABASE ARCHITECTURE
+
+Build a reliable backend for the application.
+
+Use technologies compatible with the existing environment.
+
+Potential integrations include:
+
+- Google Gemini API.
+- Firebase Authentication.
+- Cloud Firestore.
+- Secure backend API routes.
+- Search API.
+- Speech recognition service.
+- Text-to-speech service.
+- Image understanding service.
+
+Do not introduce every technology unnecessarily.
+
+Select the simplest reliable architecture that supports the required functionality.
+
+## DATABASE REQUIREMENTS
+
+Where a database is configured, manage:
+
+- User profiles.
+- Language preferences.
+- Conversation history.
+- Application settings.
+- Relevant user preferences.
+
+Use appropriate database security rules.
+
+Validate authenticated user identity on the backend.
+
+Do not expose one user's data to another user.
+
+Avoid storing unnecessary personal information.
+
+Do not create destructive database changes without a safe migration strategy.
+
+==================================================
+
+# PHASE 19 — AI BACKEND INTEGRATION
+
+Integrate the actual AI model.
+
+For Google Gemini integration, use the official supported Google GenAI SDK and the currently supported model available to the project.
+
+Requirements:
+
+- Server-side initialization.
+- Secure API key configuration.
+- Asynchronous requests.
+- Input validation.
+- Context-aware conversations.
+- Structured responses where appropriate.
+- Request timeouts.
+- Rate-limit handling.
+- Error handling.
+- Appropriate logging.
+
+Do not hardcode API credentials.
+
+Do not expose credentials through frontend JavaScript.
+
+Do not use fake responses.
+
+Do not pretend that the AI request succeeded when the API fails.
+
+If the selected model becomes unavailable, explain the issue and identify the configuration needed.
+
+==================================================
+
+# PHASE 20 — MULTILINGUAL RESPONSE QUALITY
+
+Language support must be more than translating English responses word by word.
+
+The AI should understand the user's language and cultural context.
+
+Requirements:
+
+- Natural language understanding.
+- Correct native-language scripts.
+- Clear terminology.
+- Appropriate pronunciation.
+- Context-aware translation.
+- Consistent language selection.
+- Proper display of regional scripts.
+
+For Tamil, Telugu, Malayalam, Kannada, Hindi, and other supported languages, use natural and understandable wording.
+
+Do not produce meaningless mixtures of languages.
+
+If a government term is commonly used in English, explain it in the selected language.
+
+Test language handling separately.
+
+==================================================
+
+# PHASE 21 — SECURITY AND PRIVACY
+
+Security is mandatory.
+
+Implement:
+
+- Secure authentication.
+- Server-side API key protection.
+- Input validation.
+- Authentication checks.
+- Database permission validation.
+- Appropriate request limits.
+- Secure error handling.
+- Protected API routes.
+- Safe document processing.
+- User data isolation.
+
+Never expose:
+
+- API keys.
+- Private credentials.
+- Authentication tokens.
+- Internal server configuration.
+- Sensitive user information.
+
+Do not ask citizens to provide:
+
+- Passwords.
+- OTPs.
+- Banking PINs.
+- Unnecessary identity credentials.
+
+Clearly explain how user data is handled.
+
+Do not claim that KALAM AI is officially affiliated with a government department.
+
+==================================================
+
+# PHASE 22 — PERFORMANCE AND RESPONSIVENESS
+
+Support:
+
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Android devices.
+- iPhones.
+
+Optimize:
+
+- 3D rendering.
+- Background animations.
+- Image assets.
+- Font loading.
+- Component rendering.
+- API requests.
+- Voice processing.
+- Database operations.
+
+Use lazy loading where appropriate.
+
+Avoid unnecessary component rerenders.
+
+Respect prefers-reduced-motion.
+
+Provide accessible controls.
+
+Maintain usability on lower-performance devices.
+
+Do not sacrifice functionality for visual effects.
+
+==================================================
+
+# PHASE 23 — ERROR HANDLING AND RECOVERY
+
+Implement understandable error handling.
+
+Handle:
+
+- Microphone permission denied.
+- Speech recognition failure.
+- Unsupported language.
+- AI API failure.
+- Search quota exhaustion.
+- Network disconnection.
+- Missing API credentials.
+- Image upload failure.
+- Authentication failure.
+- Database permission errors.
+- Server timeouts.
+
+Display clear messages.
+
+Provide retry actions where appropriate.
+
+Do not expose raw backend errors to users.
+
+Do not leave the application stuck in a loading state.
+
+==================================================
+
+# PHASE 24 — FUNCTIONAL TESTING
+
+This is not merely a design project.
+
+The complete application must be tested.
+
+## AUTHENTICATION TESTS
+
+- Open sign-in page.
+- Register an account where supported.
+- Sign in.
+- Test Google authentication.
+- Test authentication failure.
+- Test session persistence.
+- Sign out.
+
+## VOICE TESTS
+
+- Grant microphone permission.
+- Start recording.
+- Speak a question.
+- Verify transcription.
+- Send the request.
+- Verify the AI response.
+- Play the spoken response.
+- Pause and resume playback.
+
+## AI TESTS
+
+Test:
+
+- Simple questions.
+- Complex questions.
+- Incomplete questions.
+- Follow-up questions.
+- Context retention.
+- Tamil conversations.
+- English conversations.
+- Other supported languages.
+- Incorrect or unavailable information.
+
+## SEARCH TESTS
+
+Verify:
+
+- Search requests.
+- Official domain identification.
+- Relevant search results.
+- Clickable website links.
+- Source references.
+- Search failures.
+- Quota exhaustion.
+
+## IMAGE TESTS
+
+Verify:
+
+- Image selection.
+- Preview.
+- Removal.
+- Upload.
+- Image understanding.
+- Invalid file handling.
+
+## APPLICATION TESTS
+
+Verify:
+
+- Homepage navigation.
+- Sign-in.
+- Main assistant.
+- Conversation history.
+- Language switching.
+- Profile settings.
+- Mobile layout.
+- Desktop layout.
+- Error recovery.
+
+Fix discovered issues.
+
+Do not mark a feature complete merely because its interface exists.
+
+==================================================
+
+# PHASE 25 — FINAL EXECUTION RULES
+
+FOLLOW THESE RULES STRICTLY:
+
+1. Build the actual KALAM AI application.
+2. Do not create an unrelated demonstration website.
+3. Do not stop after creating the homepage.
+4. Do not stop after creating the visual design.
+5. Do not create fake authentication.
+6. Do not create fake AI responses.
+7. Do not create fake government search results.
+8. Do not invent official website links.
+9. Do not expose API keys.
+10. Do not create decorative buttons without actions.
+11. Do not leave unfinished placeholder pages.
+12. Do not sacrifice usability for animation.
+13. Do not request unnecessary personal information.
+14. Do not claim successful government submissions without confirmation.
+15. Do not fabricate test results.
+16. Do not silently ignore build errors.
+17. Do not activate paid services automatically.
+18. Do not remove working integrations unnecessarily.
+19. Do not create unnecessary features outside the defined scope.
+20. Prioritize a working application over unnecessary complexity.
+
+If external credentials or configurations are unavailable, implement the integration as far as possible and clearly identify what remains necessary.
+
+==================================================
+
+# PHASE 26 — FINAL QUALITY EXPECTATION
+
+The finished KALAM AI application should feel like:
+
+A sophisticated midnight digital environment.
+
+A premium botanical experience.
+
+An intelligent multilingual AI companion.
+
+A simple gateway to government information.
+
+A reliable citizen assistance platform.
+
+The application must combine:
+
+PREMIUM VISUAL DESIGN
+
++
+
+ADVANCED CONVERSATIONAL AI
+
++
+
+NATURAL VOICE INTERACTION
+
++
+
+INDIAN LANGUAGE SUPPORT
+
++
+
+VERIFIED GOVERNMENT INFORMATION
+
++
+
+IMAGE AND DOCUMENT UNDERSTANDING
+
++
+
+SECURE BACKEND ARCHITECTURE
+
++
+
+EXCELLENT USER EXPERIENCE.
+
+The homepage should immediately impress a hackathon judge.
+
+The main assistant should feel intuitive and natural.
+
+The AI should provide genuinely useful answers.
+
+The official links should lead to relevant websites.
+
+The entire application should be responsive, accessible, secure, and reliable.
+
+==================================================
+
+# FINAL DEVELOPMENT INSTRUCTION
+
+Do not stop after generating a development plan.
+
+Do not stop after implementing the homepage.
+
+Do not stop after creating the voice assistant interface.
+
+Inspect the project, implement the application, connect the configured services, run available tests, fix discovered errors, and verify the important application flows.
+
+Work systematically until all feasible requirements are implemented.
+
+At completion, provide a development report containing:
+
+1. Features implemented.
+2. Frontend components created.
+3. Backend functionality implemented.
+4. AI integration status.
+5. Authentication status.
+6. Database integration status.
+7. Voice recognition status.
+8. Text-to-speech status.
+9. Supported language status.
+10. Search integration status.
+11. Image understanding status.
+12. Security measures implemented.
+13. Tests performed.
+14. Actual test results.
+15. Required external configurations.
+16. Remaining limitations.
+
+Be completely honest about what works and what requires further configuration.
+
+# THE ULTIMATE OBJECTIVE
+
+Create KALAM AI as a premium, intelligent, multilingual, voice-first citizen assistance application that makes government information easier for every Indian citizen to understand, discover, and access.
+
+**DESIGN WITH EXCELLENCE. BUILD WITH INTELLIGENCE. IMPLEMENT WITH PRECISION. TEST EVERYTHING.**
